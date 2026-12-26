@@ -1,0 +1,119 @@
+
+body {
+    background-color: #526b9b;
+    font-family: Arial;
+    padding: 10px;
+}
+
+h3 {
+    color: white;
+    margin: 5px 0 10px;
+}
+
+.container {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 12px;
+}
+
+.box {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex: 1;
+    height: 75px;
+    padding: 10px;
+    color: white;
+    border: 1px solid #aaa;
+}
+
+.box h1 {
+    background: white;
+    color: #69a52b;
+    border-radius: 50%;
+    padding: 8px;
+}
+
+.box p {
+    text-align: right;
+    font-size: 12px;
+}
+
+.green {
+    background: #65ad00;
+}
+
+.orange {
+    background: #ff850c;
+}
+
+.cyan {
+    background: #1eafb2;
+}
+
+.dashboard {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.panel {
+    background: white;
+    height: 245px;
+    padding: 8px;
+    color: #666;
+    overflow: hidden;
+}
+
+.panel h4 {
+    text-align: center;
+    font-size: 11px;
+    font-weight: normal;
+    margin: 0 0 10px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 8px;
+}
+
+td, th {
+    padding: 5px;
+    border-bottom: 1px solid #ddd;
+    text-align: left;
+}
+
+.pages {
+    text-align: center;
+    font-size: 10px;
+}
+
+.map {
+    text-align: center;
+    font-size: 85px;
+}
+
+.bars {
+    display: flex;
+    justify-content: space-around;
+    align-items: end;
+    height: 205px;
+    color: #ff850c;
+    font-size: 32px;
+}
+
+.circles {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    font-size: 55px;
+    color: #65ad00;
+}
+
+.circles small {
+    display: block;
+    font-size: 10px;
+    text-align: center;
+    color: gray;
+}
